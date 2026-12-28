@@ -94,7 +94,7 @@ Objetivo: sair do mapa e entrar na causa.
 - Releia, em blocos de 100 linhas, apenas os trechos marcados na etapa anterior como quebra ou decisão.
 - Depois releia os trechos mais densos em blocos de 50 linhas.
 - Para cada trecho, escreva a cadeia completa: o que foi prometido, o que foi entregue, o que a tela mostrou e o que foi corrigido.
-- O episódio do Servidor 2 é o modelo desta etapa (o caso completo está em [06 — Servidor 2 e a promessa quebrada](06-servidor-2-promessa-quebrada.md)). A pergunta não é quem errou. A pergunta é qual peça faltava entre o cadastro e o uso real, e por que o relatório chamou de completo um sistema incompleto.
+- O episódio do Servidor 2 é o modelo desta etapa (o caso completo está em [06 — Servidor 2 e a promessa quebrada](06-servidor-2-promessa-quebrada.md)). A pergunta não é quem errou. A pergunta é qual peça faltava entre o cadastro e o uso real, e por que Muzi chamou de completo um sistema incompleto.
 
 Saída da etapa: para cada quebra estudada, uma cadeia promessa, entrega, prova e correção, sem pular o elo que incomoda.
 

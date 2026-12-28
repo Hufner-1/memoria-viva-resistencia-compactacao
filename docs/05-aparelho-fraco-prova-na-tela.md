@@ -69,7 +69,7 @@ A decisão correta separa 3 perguntas:
 
 Compatibilidade sem prova vira chute. Segurança sem compatibilidade vira produto que não abre. O projeto precisa registrar os 2 lados, com limite nomeado, em vez de esconder o conflito atrás de uma afirmação genérica.
 
-A falha concreta já aconteceu: https foi afirmado sem prova de TLS no Visiontec. A correção de método é registrar, por aparelho, se ele abre http, se negocia https, qual certificado aceita, o que acontece em redirecionamento e qual parte do fluxo fica proibida naquele caminho. Sem esse registro, “suporta aparelho antigo” é frase de vitrine.
+A falha concreta já aconteceu: Muzi afirmou https sem prova de TLS no Visiontec. A correção de método é registrar, por aparelho, se ele abre http, se negocia https, qual certificado aceita, o que acontece em redirecionamento e qual parte do fluxo fica proibida naquele caminho. Sem esse registro, “suporta aparelho antigo” é frase de vitrine.
 
 ### 2.3 Aparelho fraco não é 1 aparelho só
 
@@ -123,7 +123,7 @@ Se o aparelho fraco cai no modo premium e quebra, a prova falhou. Se o aparelho 
 
 ### 4.1 A lição dos 128 MB
 
-A versão web já caiu por falta de memória em processo limitado a 128 MB quando um fluxo funcional incorporado foi trocado por uma API pesada (API é a interface que entrega os dados para a página) que carregava catálogo e dados demais de uma vez.
+A versão web já caiu por falta de memória em processo limitado a 128 MB quando Muzi trocou um fluxo funcional incorporado por uma API pesada (API é a interface que entrega os dados para a página) que carregava catálogo e dados demais de uma vez.
 
 A correção exigida foi restaurar o fluxo funcional byte a byte, exatamente como ele estava antes da troca.
 
